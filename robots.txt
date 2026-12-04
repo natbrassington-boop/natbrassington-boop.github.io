@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://natbrassington-boop.github.io/sitemap.xml
